@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Exam System</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Candidate Details</h2>
+
+    <input id="name" placeholder="Enter your name">
+    <input id="skills" placeholder="Languages known">
+
+    <select id="testType">
+        <option value="">Select Exam</option>
+        <option value="python">Python</option>
+        <option value="java">Java</option>
+        <option value="web">Web</option>
+        <option value="mixed">Mixed</option>
+    </select>
+
+    <select id="level">
+        <option value="">Difficulty</option>
+        <option value="easy">Easy</option>
+        <option value="medium">Medium</option>
+        <option value="hard">Hard</option>
+    </select>
+
+    <button onclick="startExam()">Start Exam</button>
+
+    <hr>
+
+    <div id="timer"></div>
+    <div id="quiz"></div>
+
+    <button id="submitBtn" onclick="submitQuiz()" disabled>Submit</button>
+
+    <div id="result"></div>
+
+    <h3>Score History</h3>
+    <table id="historyTable">
+        <tr>
+            <th>Name</th>
+            <th>Exam</th>
+            <th>Score</th>
+            <th>%</th>
+            <th>Date</th>
+        </tr>
+    </table>
+
+    <textarea id="review" placeholder="Write your review..." style="display:none;"></textarea>
+    <button id="reviewBtn" onclick="saveReview()" style="display:none;">Submit Review</button>
+
+    <button onclick="adminReset()">Admin Reset</button>
+</div>
+
+<script src="assets/js/script.js"></script>
+</body>
+</html>
